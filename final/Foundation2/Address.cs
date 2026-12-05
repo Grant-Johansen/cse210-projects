@@ -5,7 +5,7 @@ class Address
     private string _state;
     private string _country;
 
-    public Address (string street, string city, string state, string country)
+    public Address (string city, string state, string street, string country)
     {
         _street = street;
         _city = city;
@@ -26,5 +26,9 @@ class Address
     public string DisplayAddress()
     {
         return $"Address: {_street} {_city}, {_state} -- {_country}";
+    }
+    public string GetCountry()
+    {
+        return _country;
     }
 }

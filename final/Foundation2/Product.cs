@@ -2,10 +2,10 @@ class Product
 {
     private string _name;
     private string _productID;
-    private int _pricePerUnit;
+    private double _pricePerUnit;
     private int _quantity;
 
-    public Product(string name, string productID, int pricePerUnit, int quantity)
+    public Product(string name, string productID, double pricePerUnit, int quantity)
     {
         _name = name;
         _productID = productID;
@@ -20,7 +20,7 @@ class Product
     {
         return _productID;
     }
-    public int GetUnitPrice()
+    public double GetUnitPrice()
     {
         return _pricePerUnit;
     }
@@ -28,10 +28,10 @@ class Product
     {
         return _quantity;
     }
-    public int TotalCost(int quantity, int unitPrice)
+    public double TotalCost(int quantity, double  unitPrice)
     {
         return quantity * unitPrice;
     }
-    
+
 
 }

@@ -8,9 +8,9 @@ class Customer
         _name = name;
         _address = address; 
     }
-    public bool CustomerLivesInUSA(Address address, string country)
+    public bool CustomerLivesInUSA( string country)
     {
-        if (address.InUSA(country) == true)
+        if (country == "USA")
         {
             return true;
         }
@@ -18,5 +18,13 @@ class Customer
         {
             return false;
         }
+    }
+    public string GetAddress()
+    {
+        return _address.DisplayAddress();
+    }
+    public string GetName()
+    {
+        return _name;
     }
 }
