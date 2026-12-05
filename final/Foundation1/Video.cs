@@ -33,4 +33,11 @@ class Video
     {
         return $"{_title} by {_author}. Video Length: {_length}";
     }
+    public void DisplayComments()
+    {
+        foreach (Comment comment in _comments)
+        {
+            Console.WriteLine(comment.FormattedComment());
+        }
+    }
 }
