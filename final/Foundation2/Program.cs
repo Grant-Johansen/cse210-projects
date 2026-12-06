@@ -39,16 +39,24 @@ class Program
         StacyOrder.AddProduct(Legos);
         StacyOrder.AddProduct(Xbox);
 
-        Console.WriteLine($"Total Cost: ${GrantOrder.GetTotalAmount(GrantAddy.GetCountry())}");
+        Console.WriteLine("GRANT'S ORDER");
+        Console.WriteLine($"Total Cost: {GrantOrder.GetTotalAmount(GrantAddy.GetCountry()):C2}");
         Console.WriteLine(GrantOrder.packingLabel());
         Console.WriteLine(GrantOrder.shippingLabel());
+        Console.WriteLine();
 
-        Console.WriteLine($"Total Cost: ${SethOrder.GetTotalAmount(SethAddy.GetCountry())}");
+        Console.WriteLine("SETH'S ORDER");
+        Console.WriteLine($"Total Cost: {SethOrder.GetTotalAmount(SethAddy.GetCountry()):C2}");
         Console.WriteLine(SethOrder.packingLabel());
         Console.WriteLine(SethOrder.shippingLabel());
+        Console.WriteLine();
 
-        Console.WriteLine($"Total Cost: ${StacyOrder.GetTotalAmount(StacyAddy.GetCountry())}");
+
+        Console.WriteLine("STACY'S ORDER");
+        Console.WriteLine($"Total Cost: {StacyOrder.GetTotalAmount(StacyAddy.GetCountry()):C2}");
         Console.WriteLine(StacyOrder.packingLabel());
         Console.WriteLine(StacyOrder.shippingLabel());
+        Console.WriteLine();
+
     }
 }

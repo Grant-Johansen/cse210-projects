@@ -43,7 +43,7 @@ class Order
     }
     public string shippingLabel()
     {
-        return $"Shipping Label- Name: {_customer.GetName()} Address: {_customer.GetAddress()}"; 
+        return $"Shipping Label-\n Name: {_customer.GetName()}\n {_customer.GetAddress()}"; 
     }
 
     public void AddProduct(Product product)
