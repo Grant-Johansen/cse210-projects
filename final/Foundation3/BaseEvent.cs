@@ -39,6 +39,14 @@ class BaseEvent
     {
         return $"{_eventTitle} is a {_description} that will be held on {_date} at {_time} at {_address.FormattedAddress()}";
     }
+    public virtual string FullDetails()
+    {
+        return $"{_eventTitle} is a {_description} that will be held on {_date} at {_time} at {_address.FormattedAddress()}.";
+    }
+    public virtual string ShortDetails()
+    {
+        return $"{_eventTitle} will be held on {_date}";
+    }
     
     
 }

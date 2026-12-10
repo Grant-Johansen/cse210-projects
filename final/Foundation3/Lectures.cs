@@ -8,10 +8,13 @@ class Lectures: BaseEvent
         _speaker = speaker;
         _capacity = capacity;
     }
-    // public string FormattedEvent()
-    // {
-    //     return $"{}";
-    // }
-    
+    public override string FullDetails()
+    {
+        return $"{GetEventTitle()} is an event about {GetDescription()} that will be held on {GetDate()} at {GetTime()} at {GetAddress()}.\nThe speaker will be {_speaker} and {_capacity} people can attend.";
+    }
+    public override string ShortDetails()
+    {
+        return $"Leture: {GetEventTitle()} will be held on {GetDate()}";
+    }
 
 }
