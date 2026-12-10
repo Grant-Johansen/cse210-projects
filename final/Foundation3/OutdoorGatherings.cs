@@ -8,11 +8,11 @@ class OutdoorGatherings: BaseEvent
     }
     public override string FullDetails()
     {
-        return $"{GetEventTitle()} is an event about {GetDescription()} that will be held on {GetDate()} at {GetTime()} at {GetAddress()}.\nPlease note the weather forcast shows {_weather} for the event. Please dress apporpriately.";
+        return $"{GetEventTitle()}, Description: {GetDescription()} that will be held on {GetDate()} at {GetTime()} at {GetAddress()}.\nPlease note the weather forcast shows {_weather} for the event. Please dress apporpriately.";
     }
     public override string ShortDetails()
     {
-        return $"Reception: {GetEventTitle()} will be held on {GetDate()}";
+        return $"Reception: {GetEventTitle()} will be held on {GetDate()}.";
     }
 
 }
