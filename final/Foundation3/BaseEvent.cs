@@ -35,6 +35,10 @@ class BaseEvent
     {
         return _address;
     }
+    public string StandardDetails()
+    {
+        return $"{_eventTitle} is a {_description} that will be held on {_date} at {_time} at {_address.FormattedAddress()}";
+    }
     
     
 }

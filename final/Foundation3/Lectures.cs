@@ -8,8 +8,10 @@ class Lectures: BaseEvent
         _speaker = speaker;
         _capacity = capacity;
     }
-    public string standardDetails()
-    {
-        return $"{GetEventTitle()} is an event about {GetDescription()} that will be held on {GetDate()} at {GetTime()} at {GetAddress()}";
-    }
+    // public string FormattedEvent()
+    // {
+    //     return $"{}";
+    // }
+    
+
 }
