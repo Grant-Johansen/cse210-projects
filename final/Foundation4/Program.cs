@@ -6,7 +6,7 @@ class Program
     {
     List<Activity> Activities = new List<Activity>();
 
-    Activity Swim = new Swimming(30,10);
+    Activity Swim = new Swimming(20,20);
     Activity Bike = new Cycling(35, 15);
     Activity Run = new Running(5, 45);
 

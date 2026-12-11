@@ -13,7 +13,7 @@ class Swimming : Activity
     {
         return Math.Round((CalDistance()/GetTime())*60.0,3);
     }
-     public double CalPace()
+     public double CalPace() //This equation feels weird but is correct. It is measuring in min per mile
     {
         return Math.Round(GetTime()/CalDistance(),3);
     }
